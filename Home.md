@@ -1,5 +1,3 @@
-Welcome to the Sitecore-Flow wiki!
-
 Sitecore Flow is a free, open source Sitecore / Microsoft Flow connector. 
 Connect Sitecore to hundreds of services including:
 
@@ -12,7 +10,7 @@ Connect Sitecore to hundreds of services including:
 
 Let the service providers take care of updating their connectors in the cloud and start integrating new systems with Sitecore without developers help.
 
-The following integrations are available:
+## The following integrations are available:
 
 * Web Forms For Marketers
 * Workflow
