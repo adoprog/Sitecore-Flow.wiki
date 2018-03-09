@@ -1,6 +1,6 @@
-Send item fields to Microsoft Flow automatically or when the editor clicks a button via workflow.
+Send item content to Microsoft Flow using workflow Actions and Commands.
 
-There is a custom workflow action called "Sitecore Flow Action".
+There is a custom workflow Action called "Sitecore Flow Action".
 
 ![](https://github.com/adoprog/Sitecore-Flow/blob/master/wiki/images/Workflow/actiontree.png)
 
