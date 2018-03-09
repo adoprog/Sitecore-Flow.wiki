@@ -13,5 +13,5 @@ Let the service providers take care of updating their connectors in the cloud an
 ## The following integrations are available:
 
 * [Web Forms for Marketers](https://github.com/adoprog/Sitecore-Flow/wiki/Web-Forms-for-Marketers)
-* Workflow
+* [Workflow](https://github.com/adoprog/Sitecore-Flow/wiki/Workflow)
 * Experience Forms (Sitecore 9)
