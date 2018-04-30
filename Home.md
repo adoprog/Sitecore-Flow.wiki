@@ -2,10 +2,8 @@ Sitecore Flow is a free, open source Sitecore / Microsoft Flow connector.
 Connect Sitecore to hundreds of services including:
 
 * Salesforce
-* Dynamics
-* SharePoint
-* Office 365
-* Docusign
+* Office 365 (incl. Dynamics CRM, SharePoint, etc.)
+* DocuSign
 * and [more](https://flow.microsoft.com/en-us/connectors/)
 
 Let the service providers take care of updating their connectors in the cloud and start integrating new systems with Sitecore without developers help.
