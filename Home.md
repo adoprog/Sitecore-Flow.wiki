@@ -14,5 +14,5 @@ Let the service providers take care of updating their connectors in the cloud an
 
 * [Web Forms for Marketers](https://github.com/adoprog/Sitecore-Flow/wiki/Web-Forms-for-Marketers)
 * [Workflow](https://github.com/adoprog/Sitecore-Flow/wiki/Workflow)
-* Experience Forms (Sitecore 9)
+* [Experience Forms](https://github.com/adoprog/Sitecore-Flow/wiki/Experience-Forms) (Sitecore 9)
 * [Marketing Automation (Sitecore 9)](https://github.com/adoprog/Sitecore-Flow/wiki/Marketing-Automation)
